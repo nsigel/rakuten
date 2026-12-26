@@ -1,0 +1,10 @@
+# Binaries
+/rakuten
+/bin/
+*.test
+*.out
+
+# OS & Editor
+.DS_Store
+.idea/
+.vscode/
